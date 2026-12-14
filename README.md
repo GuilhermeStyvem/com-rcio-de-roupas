@@ -1,8 +1,8 @@
-# 👗 Loja Virtual de Roupas — Backend
+# Loja Virtual de Roupas — Backend
 
 API REST desenvolvida com **Python + FastAPI** e banco de dados **SQLite**.
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 loja_virtual/
@@ -19,7 +19,7 @@ loja_virtual/
 └── requirements.txt
 ```
 
-## ⚙️ Instalação
+## Instalação
 
 ```bash
 # 1. Clone o repositório e entre na pasta
@@ -47,7 +47,7 @@ Acesse:
 
 ---
 
-## 🗄️ Banco de Dados
+## Banco de Dados
 
 O arquivo `loja_virtual.db` é gerado automaticamente na raiz do projeto na
 primeira execução. As tabelas são criadas via SQLAlchemy ORM.
@@ -69,7 +69,7 @@ Roupa
 
 ---
 
-## 🔐 Autenticação
+## Autenticação
 
 A API usa **JWT (JSON Web Token)**. O fluxo é:
 
@@ -82,44 +82,44 @@ A API usa **JWT (JSON Web Token)**. O fluxo é:
 
 ---
 
-## 📡 Endpoints
+## Endpoints
 
 ### Autenticação
 | Método | Rota | Descrição | Auth? |
 |--------|------|-----------|-------|
-| POST | `/auth/register` | Cadastrar cliente | ❌ |
-| POST | `/auth/login` | Login (retorna JWT) | ❌ |
+| POST | `/auth/register` | Cadastrar cliente | Não |
+| POST | `/auth/login` | Login (retorna JWT) | Não |
 
 ### Clientes
 | Método | Rota | Descrição | Auth? |
 |--------|------|-----------|-------|
-| GET | `/clientes/` | Listar clientes | ✅ |
-| GET | `/clientes/{id}` | Buscar cliente | ✅ |
-| PUT | `/clientes/{id}` | Atualizar cliente | ✅ |
-| DELETE | `/clientes/{id}` | Excluir cliente | ✅ |
+| GET | `/clientes/` | Listar clientes | Sim |
+| GET | `/clientes/{id}` | Buscar cliente | Sim |
+| PUT | `/clientes/{id}` | Atualizar cliente | Sim |
+| DELETE | `/clientes/{id}` | Excluir cliente | Sim |
 
 ### Produtos
 | Método | Rota | Descrição | Auth? |
 |--------|------|-----------|-------|
-| GET | `/produtos/` | Listar produtos | ❌ |
-| GET | `/produtos/{id}` | Buscar produto + roupas | ❌ |
-| GET | `/produtos/{id}/roupas` | Roupas de um produto | ❌ |
-| POST | `/produtos/` | Criar produto | ✅ |
-| PUT | `/produtos/{id}` | Atualizar produto | ✅ |
-| DELETE | `/produtos/{id}` | Excluir produto | ✅ |
+| GET | `/produtos/` | Listar produtos | Não |
+| GET | `/produtos/{id}` | Buscar produto + roupas | Não |
+| GET | `/produtos/{id}/roupas` | Roupas de um produto | Não |
+| POST | `/produtos/` | Criar produto | Sim |
+| PUT | `/produtos/{id}` | Atualizar produto | Sim |
+| DELETE | `/produtos/{id}` | Excluir produto | Sim |
 
 ### Roupas
 | Método | Rota | Descrição | Auth? |
 |--------|------|-----------|-------|
-| GET | `/roupas/` | Listar roupas | ❌ |
-| GET | `/roupas/{id}` | Buscar roupa | ❌ |
-| POST | `/roupas/` | Criar roupa | ✅ |
-| PUT | `/roupas/{id}` | Atualizar roupa | ✅ |
-| DELETE | `/roupas/{id}` | Excluir roupa | ✅ |
+| GET | `/roupas/` | Listar roupas | Não |
+| GET | `/roupas/{id}` | Buscar roupa | Não |
+| POST | `/roupas/` | Criar roupa | Sim |
+| PUT | `/roupas/{id}` | Atualizar roupa | Sim |
+| DELETE | `/roupas/{id}` | Excluir roupa | Sim |
 
 ---
 
-## 📦 Exemplos de uso
+## Exemplos de uso
 
 ### Cadastro
 ```json
@@ -170,7 +170,7 @@ Authorization: Bearer <token>
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - **FastAPI** — framework web moderno e rápido
 - **SQLAlchemy** — ORM para banco de dados relacional
@@ -182,7 +182,7 @@ Authorization: Bearer <token>
 
 ---
 
-## 👩‍💻 Desenvolvido para
+## Desenvolvido para
 
 Faculdade CCI — Curso de Análise e Desenvolvimento de Sistemas
 Disciplina: Desenvolvimento de APIs REST
